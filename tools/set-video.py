@@ -6,7 +6,7 @@ Kullanım:  python3 set-video.py <sayfa-yolu> <video-id-veya-url> [yayın-tarihi
 oEmbed'den başlık ve küçük resmi çeker; iframe'i günceller ve
 VideoObject JSON-LD bloğunu ekler/değiştirir.
 """
-import json
+import html, json
 import re
 import sys
 import urllib.request
@@ -41,7 +41,7 @@ video = {
     "@context": "https://schema.org",
     "@type": "VideoObject",
     "name": title,
-    "description": re.search(r'<meta name="description" content="([^"]*)"', h).group(1),
+    "description": html.unescape(re.search(r'<meta name="description" content="([^"]*)"', h).group(1)),
     "thumbnailUrl": [thumb],
     "embedUrl": f"https://www.youtube.com/embed/{vid}",
     "contentUrl": f"https://www.youtube.com/watch?v={vid}",
