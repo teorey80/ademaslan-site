@@ -19,6 +19,8 @@
 /nef-camlitepe.html     /projeler/nef-camlitepe/     301!
 /rehberler/deger-artis-vergisi-hesaplama    /rehberler/deger-artisi-vergisi-hesaplama/   301!
 /rehberler/deger-artis-vergisi-hesaplama/   /rehberler/deger-artisi-vergisi-hesaplama/   301!
+/rehberler/guvenli-odeme-sistemi-ertelendi    /rehberler/tapuda-guvenli-odeme-sistemi/   301!
+/rehberler/guvenli-odeme-sistemi-ertelendi/   /rehberler/tapuda-guvenli-odeme-sistemi/   301!
 
 # Dinamik yedekler: /projeler/<slug>/index.html ve /rehberler/<slug>/index.html
 # statik dosyaları bu kurallardan ÖNCE sunulur; kurallar yalnızca henüz statik

@@ -37,7 +37,7 @@
 - [Ev almadan önce 7 kontrol](https://ademaslan.com/rehberler/ev-almadan-once-7-kontrol/)
 - [Tapu takyidat (haciz, ipotek, tedbir) sorgulama](https://ademaslan.com/rehberler/tapu-takyidat-sorgulama/)
 - [Tapu devrinde 10 kritik hata](https://ademaslan.com/rehberler/tapu-devrinde-10-kritik-hata/)
-- [Tapuda güvenli ödeme sistemi](https://ademaslan.com/rehberler/guvenli-odeme-sistemi-ertelendi/)
+- [Tapuda güvenli ödeme sistemi nasıl işler? (adım adım, bankalar, 600 TL ücret)](https://ademaslan.com/rehberler/tapuda-guvenli-odeme-sistemi/)
 - [e-Devlet tapu kilitleme (Web Tapu)](https://ademaslan.com/rehberler/tapu-kilitleme-web-tapu/)
 - [Tapu harcı eksik beyan düzeltme (VUK 371)](https://ademaslan.com/rehberler/tapu-harci-matrah-duzeltme/)
 - [Değer artışı kazancı vergisi hesaplama aracı](https://ademaslan.com/rehberler/deger-artisi-vergisi-hesaplama/)
